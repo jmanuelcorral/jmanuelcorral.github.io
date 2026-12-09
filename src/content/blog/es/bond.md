@@ -5,6 +5,7 @@ lang: 'es'
 translationKey: 'bond'
 slug: 'bond-mis-agentes-de-codigo-trabajando-juntos'
 pubDate: '2026-10-27T10:00:00+01:00'
+updatedDate: '2026-12-09T10:00:00+01:00'
 tags: ['ai', 'agents', 'herdr', 'cli', 'developer-experience', 'open-source']
 category: 'ai'
 kind: 'Post · Agentes de desarrollo'
@@ -15,7 +16,7 @@ Si usas más de un agente de código, seguramente conoces esta escena: cinco ter
 
 A eso súmale que cada agente tiene sus manías. Claude Code quiere un `CLAUDE.md`. pi lee `AGENTS.md`. Copilot busca los servidores MCP en un sitio, opencode en otro y Codex en un tercero, porque la variedad es la sal de la vida. Cambiar de agente significa volver a escribir la misma configuración con otro acento.
 
-Para dejar de hacer de traductor y de recepcionista a la vez he construido **[bond](https://josecorral.dev/bond/)**: una herramienta de línea de comandos que te deja declarar una vez lo que quieres en tu repo y abre a tus agentes en un puesto de trabajo donde puedes ver quién está trabajando, quién ha terminado y quién te necesita.
+Para dejar de hacer de traductor y de recepcionista a la vez he construido **[bond](https://bond-labs-hq.github.io/bond-docs/)**: una herramienta de línea de comandos que te deja declarar una vez lo que quieres en tu repo y abre a tus agentes en un puesto de trabajo donde puedes ver quién está trabajando, quién ha terminado y quién te necesita.
 
 Su lema es *licence to code*. Sí, hay un 007 escondido en el logo. No, no me arrepiento.
 
@@ -50,8 +51,6 @@ Lo demás pasa solo: cada agente escribe su página, la tabla en vivo enseña c�
   Tu navegador no permite reproducir este vídeo. <a href="/bond-orquestador.mp4">Descargar el vídeo de bond en acción</a>.
 </video>
 <p id="bond-orquestador-caption">Claude orquesta a dos agentes pi: plan, reparto, cuatro paneles a la vez, revisión con correcciones, integración y limpieza. Grabación real de 2 minutos y 42 segundos, sin audio.</p>
-
-En la [web de bond](https://josecorral.dev/bond/) hay cuatro vídeos más, cortos, grabados sobre un proyecto real en Rust.
 
 ## Empezó siendo mi configuración de pi
 
@@ -177,20 +176,16 @@ Prefiero dejar los límites claros:
 
 ## Instálalo
 
+> **Actualización (diciembre de 2026):** bond se ha mudado a la organización [bond-labs-hq](https://github.com/bond-labs-hq) y ahora solo se instala con npm (Node 22.15 o posterior), en Linux, macOS y Windows. Los instaladores, la fórmula de Homebrew y el paquete `@jmanuelcorral/bond` ya no se actualizan; si venías de ahí, la [guía de migración](https://bond-labs-hq.github.io/bond-docs/migracion) conserva tu configuración.
+
 ```bash
-brew install jmanuelcorral/tap/bond                                                    # macOS y Linux
-curl -fsSL https://raw.githubusercontent.com/jmanuelcorral/bond/main/install.sh | sh   # sin Homebrew
+npx -y @bond-labs-hq/bond-orchestrator@latest setup   # bond, hc y Bond, la app de escritorio
+npm i -g @bond-labs-hq/bond                         # solo bond
 ```
 
-En Windows:
+Después, `bond setup` y a correr.
 
-```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/jmanuelcorral/bond/main/install.ps1 | iex"
-```
-
-Después, `bond setup` y a correr. Los instaladores comprueban la suma SHA-256 del binario que descargan, pero el consejo de siempre sigue en pie: **antes de mandar un script de internet a tu shell, échale un vistazo**. Son unas sesenta líneas; se leen en un café.
-
-La [guía de primeros pasos](https://josecorral.dev/bond/getting-started) te lo cuenta paso a paso, y el código está en [github.com/jmanuelcorral/bond](https://github.com/jmanuelcorral/bond) con licencia MIT. Si algo falla o se te ocurre una mejora, abre una issue: se agradece de verdad.
+La [guía de primeros pasos](https://bond-labs-hq.github.io/bond-docs/getting-started) te lo cuenta paso a paso, y el código está en [github.com/bond-labs-hq/bond](https://github.com/bond-labs-hq/bond) con licencia MIT. Si algo falla o se te ocurre una mejora, abre una issue: se agradece de verdad.
 
 ## Licencia para programar
 

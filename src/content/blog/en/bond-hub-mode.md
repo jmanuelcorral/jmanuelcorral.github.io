@@ -141,4 +141,4 @@ If you have one repo, you do not need a hub. `bond init`, `bond` and `bond team`
 
 Hub mode makes it easier to start and supervise a change across repositories, but the important decisions are still mine. Bond does not merge, rebase or push. Worktrees isolate changes and the status pane makes them visible; checking that the pieces fit is still engineering work. The minions help a lot. Technical judgement still does not fit in a Herdr pane, as far as I know.
 
-The code is at [github.com/jmanuelcorral/bond](https://github.com/jmanuelcorral/bond), under the MIT license. The [hub mode guide](https://josecorral.dev/bond/en/workstation#a-vertical-branch-in-a-hub) covers the commands and options. For the details, there is also the [reference](https://josecorral.dev/bond/en/reference#bond-hub).
+The code is at [github.com/bond-labs-hq/bond](https://github.com/bond-labs-hq/bond), under the MIT license. The `bond hub` commands are summarized in [the pieces](https://bond-labs-hq.github.io/bond-docs/en/piezas) section of the docs.
