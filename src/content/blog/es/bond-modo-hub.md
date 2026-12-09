@@ -141,4 +141,4 @@ Si tienes un solo repo, no necesitas un hub. `bond init`, `bond` y `bond team` s
 
 El modo hub facilita empezar y supervisar un cambio que cruza repositorios, pero las decisiones importantes siguen siendo mías. Bond no hace merge, rebase ni push. Los worktrees aíslan los cambios y el panel los hace visibles; comprobar que las piezas encajan sigue siendo trabajo de ingeniería. Los minions ayudan mucho. El criterio técnico, de momento, no cabe en un panel de Herdr.
 
-El código está en [github.com/jmanuelcorral/bond](https://github.com/jmanuelcorral/bond), con licencia MIT. La guía de [modo hub](https://josecorral.dev/bond/puesto#una-rama-vertical-en-un-hub) cuenta los comandos y sus opciones. Y si quieres ver los detalles sin el comentario, también tienes la [referencia](https://josecorral.dev/bond/reference#bond-hub).
+El código está en [github.com/bond-labs-hq/bond](https://github.com/bond-labs-hq/bond), con licencia MIT. Los comandos de `bond hub` están resumidos en [las piezas](https://bond-labs-hq.github.io/bond-docs/piezas) de la documentación.

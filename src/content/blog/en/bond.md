@@ -5,6 +5,7 @@ lang: 'en'
 translationKey: 'bond'
 slug: 'bond-my-coding-agents-working-together'
 pubDate: '2026-10-27T10:00:00+01:00'
+updatedDate: '2026-12-09T10:00:00+01:00'
 tags: ['ai', 'agents', 'herdr', 'cli', 'developer-experience', 'open-source']
 category: 'ai'
 kind: 'Post · Coding agents'
@@ -15,7 +16,7 @@ If you use more than one coding agent, you probably know this scene: five termin
 
 Add to that the fact that every agent has its quirks. Claude Code wants a `CLAUDE.md`. pi reads `AGENTS.md`. Copilot looks for MCP servers in one place, opencode in another and Codex in a third, because variety is the spice of life. Switching agents means writing the same configuration again with a different accent.
 
-To stop acting as translator and receptionist at the same time, I built **[bond](https://josecorral.dev/bond/en/)**: a command-line tool that lets you declare once what you want in your repo and opens your agents in a workstation where you can see who is working, who has finished and who needs you.
+To stop acting as translator and receptionist at the same time, I built **[bond](https://bond-labs-hq.github.io/bond-docs/en/)**: a command-line tool that lets you declare once what you want in your repo and opens your agents in a workstation where you can see who is working, who has finished and who needs you.
 
 Its tagline is *licence to code*. Yes, there is a 007 hidden in the logo. No, I do not regret it.
 
@@ -50,8 +51,6 @@ The rest happens on its own: each agent writes its page, the live table shows ho
   Your browser cannot play this video. <a href="/bond-orquestador.mp4">Download the video of bond in action</a>.
 </video>
 <p id="bond-orchestrator-caption">Claude orchestrates two pi agents: plan, split, four panes at once, review with fixes, merge and cleanup. A real 2 minute 42 second recording, no audio. The CLI messages are in Spanish.</p>
-
-The [bond website](https://josecorral.dev/bond/en/) has four more short videos, recorded on a real Rust project.
 
 ## It started as my pi configuration
 
@@ -177,20 +176,16 @@ I would rather be clear about the limits:
 
 ## Install it
 
+> **Update (December 2026):** bond has moved to the [bond-labs-hq](https://github.com/bond-labs-hq) organization and now installs only with npm (Node 22.15 or later), on Linux, macOS and Windows. The installers, the Homebrew formula and the `@jmanuelcorral/bond` package are no longer updated; if you came from there, the [migration guide](https://bond-labs-hq.github.io/bond-docs/en/migracion) keeps your configuration.
+
 ```bash
-brew install jmanuelcorral/tap/bond                                                    # macOS and Linux
-curl -fsSL https://raw.githubusercontent.com/jmanuelcorral/bond/main/install.sh | sh   # without Homebrew
+npx -y @bond-labs-hq/bond-orchestrator@latest setup   # bond, hc and Bond, the desktop app
+npm i -g @bond-labs-hq/bond                         # bond only
 ```
 
-On Windows:
+Then `bond setup` and off you go.
 
-```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/jmanuelcorral/bond/main/install.ps1 | iex"
-```
-
-Then `bond setup` and off you go. The installers check the SHA-256 sum of the binary they download, but the usual advice still stands: **before piping a script from the internet into your shell, take a look at it**. It is about sixty lines; one coffee's worth of reading.
-
-The [getting started guide](https://josecorral.dev/bond/en/getting-started) walks you through it step by step, and the code lives at [github.com/jmanuelcorral/bond](https://github.com/jmanuelcorral/bond) under the MIT licence. If something breaks or you think of an improvement, open an issue: it is genuinely appreciated.
+The [getting started guide](https://bond-labs-hq.github.io/bond-docs/en/getting-started) walks you through it step by step, and the code lives at [github.com/bond-labs-hq/bond](https://github.com/bond-labs-hq/bond) under the MIT licence. If something breaks or you think of an improvement, open an issue: it is genuinely appreciated.
 
 ## Licence to code
 

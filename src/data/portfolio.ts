@@ -30,8 +30,8 @@ export const FEATURED_REPOS: FeaturedRepo[] = [
   {
     variant: 'flag',
     name: 'bond',
-    url: 'https://github.com/jmanuelcorral/bond',
-    docsUrl: 'https://josecorral.dev/bond/',
+    url: 'https://github.com/bond-labs-hq/bond',
+    docsUrl: 'https://bond-labs-hq.github.io/bond-docs/',
     language: { es: 'TypeScript', en: 'TypeScript' },
     languageClass: 'st-exp',
     badge: { es: 'Proyecto principal · maintainer', en: 'Flagship project · maintainer' },
@@ -39,8 +39,8 @@ export const FEATURED_REPOS: FeaturedRepo[] = [
     showIcon: true,
     tags: ['agents', 'cli', 'herdr', 'worktrees'],
     desc: {
-      es: 'Tus agentes de código, trabajando juntos: configura una vez por repo a pi, Claude Code, Codex, Copilot, opencode, Crush o Gemini, ábrelos en Herdr y reparte el trabajo entre varios agentes, cada uno en su rama y su worktree.',
-      en: 'Your coding agents, working together: configure pi, Claude Code, Codex, Copilot, opencode, Crush or Gemini once per repo, open them in Herdr and split the work across several agents, each on its own branch and worktree.',
+      es: 'Tus agentes de código, trabajando juntos: configura una vez por repo a pi, Claude Code, Codex, Copilot, opencode, Crush o Antigravity y reparte el trabajo entre varios agentes, cada uno en su rama y su worktree. Ahora vive en la organización bond-labs-hq, con un orquestador de tickets y Bond, la app de escritorio.',
+      en: 'Your coding agents, working together: configure pi, Claude Code, Codex, Copilot, opencode, Crush or Antigravity once per repo and split the work across several agents, each on its own branch and worktree. It now lives in the bond-labs-hq organization, with a ticket orchestrator and Bond, the desktop app.',
     },
   },
   {
